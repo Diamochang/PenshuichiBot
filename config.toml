@@ -1,0 +1,16 @@
+[ErisPulse.server]
+host = "0.0.0.0"
+port = 8000
+
+[ErisPulse.logger]
+level = "INFO"
+log_files = []
+memory_limit = 1000
+
+[ErisPulse.event.command]
+prefix = "/"
+case_sensitive = true
+allow_space_prefix = false
+
+[ErisPulse.event.message]
+ignore_self = true
